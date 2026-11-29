@@ -59,6 +59,10 @@ Architectural quality should be evaluated through explicit fitness criteria and 
 
 AI agents and models can provide intelligence and execute authorized tasks, but their participation must respect business authority, policies, and control boundaries.
 
+### Abstraction in service of change
+
+Introduce shared abstractions when they reduce the total cost of change without unnecessarily coupling independently evolving responsibilities.
+
 ## Architecture notes and diagrams
 
 The repository supports a growing collection of public GitHub Gists.
@@ -80,6 +84,7 @@ The repository supports a growing collection of public GitHub Gists.
 | When Is Eventual Consistency Acceptable? | When can consumers tolerate stale information without compromising business invariants? |
 | Who Owns the Truth When Data Is Replicated? | Who can authoritatively change a business fact, and how should downstream representations be corrected? |
 | How Do You Know an Architecture Is Working? | How can architectural goals be translated into measurable fitness criteria and validated through observable evidence? |
+| When Does an Abstraction Become a Liability? | When does the cost of abstraction and coordination outweigh the cost of duplication? |
 
 Each diagram is intended to communicate one architectural distinction clearly.
 
@@ -104,7 +109,8 @@ architecture-assets/
 │   ├── when-is-a-retry-actually-safe.svg
 │   ├── when-is-eventual-consistency-acceptable.svg
 │   ├── who-owns-the-truth-when-data-is-replicated.svg
-│   └── how-do-you-know-an-architecture-is-working.svg
+│   ├── how-do-you-know-an-architecture-is-working.svg
+│   └── when-does-an-abstraction-become-a-liability.svg
 └── README.md
 ```
 
@@ -124,6 +130,7 @@ They use a consistent, minimalist visual language to prioritize architectural cl
 - Consistency Guarantees and Business Invariants
 - Data Authority, Replication, and Reconciliation
 - Architectural Quality, Fitness Functions, and Evolution
+- Abstraction, Reuse, and Change Coupling
 - Temporal Modeling and Rule Versioning
 - AI Agents and Enterprise Systems
 - Business and Technology Alignment
