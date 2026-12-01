@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+<title id="title">Where Should Authorization Decisions Live?</title>
+<desc id="desc">Gateway, application and domain authorization responsibilities, supported by shared policy decision infrastructure, with tenant isolation and audit across boundaries. Business invariants remain independently enforced.</desc>
+<rect width="1000" height="680" rx="16" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172334">
+<text x="40" y="49" font-size="30" font-weight="700">Where Should Authorization Decisions Live?</text>
+<text x="40" y="79" font-size="17" fill="#475569">Policy ownership, decision-making and enforcement</text>
+<rect x="40" y="103" width="920" height="77" rx="10" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="500" y="132" font-size="20" font-weight="700" text-anchor="middle">Shared security governance</text>
+<text x="500" y="158" font-size="15" text-anchor="middle" fill="#475569">Identity · Policy standards · Shared policy decision infrastructure (PDP)</text>
+<path d="M285 180V199 M560 180V199" stroke="#94a3b8" stroke-dasharray="5 4" fill="none"/>
+<rect x="40" y="199" width="638" height="96" rx="9" fill="#eff6ff" stroke="#93c5fd"/>
+<rect x="40" y="315" width="638" height="96" rx="9" fill="#f5f3ff" stroke="#c4b5fd"/>
+<rect x="40" y="431" width="638" height="96" rx="9" fill="#ecfdf5" stroke="#86bca5"/>
+<g font-size="21" font-weight="700"><text x="60" y="230" fill="#1d4ed8">Gateway</text><text x="60" y="346" fill="#6d28d9">Application</text><text x="60" y="462" fill="#087f5b">Domain</text></g>
+<g font-size="15"><text x="60" y="255" fill="#1d4ed8">Technical access</text><text x="60" y="371" fill="#6d28d9">Use-case authorization</text><text x="60" y="487" fill="#087f5b">Business authorization</text></g>
+<path d="M270 213V281 M270 329V397 M270 445V513" fill="none" stroke="#cbd5e1"/>
+<g font-size="16"><text x="288" y="235">Credentials and token scopes</text><text x="288" y="351">Actor, action and resource context</text><text x="288" y="467">Delegation and authoritative facts</text></g>
+<g font-size="16" font-weight="700"><text x="288" y="262">Enforce boundary access (PEP)</text><text x="288" y="378">Enforce use-case permissions (PEP)</text><text x="288" y="494">Own policies; enforce business authority</text></g>
+<path d="M359 295V311 m-5 -5 5 5 5 -5 M359 411V427 m-5 -5 5 5 5 -5" stroke="#64748b" stroke-width="2" fill="none"/>
+<rect x="698" y="199" width="125" height="328" rx="9" fill="white" stroke="#94a3b8"/>
+<rect x="835" y="199" width="125" height="328" rx="9" fill="white" stroke="#94a3b8"/>
+<g text-anchor="middle"><g font-size="17" font-weight="700"><text x="760" y="335">Tenant</text><text x="760" y="356">isolation</text><text x="897" y="335">Audit and</text><text x="897" y="356">traceability</text></g><g font-size="14" fill="#475569"><text x="760" y="386">Preserve</text><text x="760" y="404">boundaries</text><text x="897" y="386">Explain</text><text x="897" y="404">decisions</text></g></g>
+<text x="359" y="550" font-size="15" text-anchor="middle" fill="#475569">Protect business invariants independently of authorization.</text>
+<rect x="40" y="574" width="920" height="80" rx="10" fill="#e6f4ee"/>
+<g text-anchor="middle" font-size="21" font-weight="700" fill="#075c43"><text x="500" y="606">Authorization follows business authority.</text><text x="500" y="634">Enforcement follows trust boundaries.</text></g>
+</g></svg>
