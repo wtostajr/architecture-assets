@@ -63,6 +63,10 @@ AI agents and models can provide intelligence and execute authorized tasks, but 
 
 Introduce shared abstractions when they reduce the total cost of change without unnecessarily coupling independently evolving responsibilities.
 
+### Authorization aligned with business authority
+
+Keep ownership of business authorization policies with the responsible capability, while enforcing access consistently across trust boundaries.
+
 ## Architecture notes and diagrams
 
 The repository supports a growing collection of public GitHub Gists.
@@ -85,6 +89,7 @@ The repository supports a growing collection of public GitHub Gists.
 | Who Owns the Truth When Data Is Replicated? | Who can authoritatively change a business fact, and how should downstream representations be corrected? |
 | How Do You Know an Architecture Is Working? | How can architectural goals be translated into measurable fitness criteria and validated through observable evidence? |
 | When Does an Abstraction Become a Liability? | When does the cost of abstraction and coordination outweigh the cost of duplication? |
+| Where Should Authorization Decisions Live? | How should business policy ownership and authorization enforcement be distributed across trust boundaries? |
 
 Each diagram is intended to communicate one architectural distinction clearly.
 
@@ -110,7 +115,8 @@ architecture-assets/
 │   ├── when-is-eventual-consistency-acceptable.svg
 │   ├── who-owns-the-truth-when-data-is-replicated.svg
 │   ├── how-do-you-know-an-architecture-is-working.svg
-│   └── when-does-an-abstraction-become-a-liability.svg
+│   ├── when-does-an-abstraction-become-a-liability.svg
+│   └── where-should-authorization-decisions-live.svg
 └── README.md
 ```
 
@@ -131,6 +137,7 @@ They use a consistent, minimalist visual language to prioritize architectural cl
 - Data Authority, Replication, and Reconciliation
 - Architectural Quality, Fitness Functions, and Evolution
 - Abstraction, Reuse, and Change Coupling
+- Authorization, Tenant Isolation, and Security Governance
 - Temporal Modeling and Rule Versioning
 - AI Agents and Enterprise Systems
 - Business and Technology Alignment
