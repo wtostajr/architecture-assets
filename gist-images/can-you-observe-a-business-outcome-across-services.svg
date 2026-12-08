@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">Everything Is Green. Except the Outcome.</title>
+  <desc id="desc">Illustrative insurance purchase dashboard. Technical health indicators are green, and application, underwriting and payment milestones have been observed. Policy issuance has not been observed by its business deadline. Customer notification is pending. Reconcile authoritative policy state before recovery.</desc>
+  <style>
+    text {font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #182431;}
+    .muted {fill:#526375;} .green {fill:#14734b;} .red {fill:#a92330;} .caps {font-size:15px;font-weight:700;letter-spacing:1.5px;}
+    .row {font-size:21px;font-weight:600;} .detail {font-size:16px;} .metric {font-size:40px;font-weight:700;}
+  </style>
+  <rect width="1200" height="850" rx="18" fill="#f7f9fb"/>
+  <text x="52" y="45" class="caps muted">ARCHITECTURE ASSETS / OPERATIONAL ARCHITECTURE</text>
+  <text x="52" y="92" font-size="41" font-weight="700">Everything Is Green. Except the Outcome.</text>
+  <text x="52" y="124" font-size="19" class="muted">Insurance purchase · Business transaction #10482 · Illustrative data</text>
+  <!-- Technical health -->
+  <rect x="52" y="150" width="1096" height="158" rx="13" fill="#ffffff" stroke="#b8d8c8" stroke-width="1.5"/>
+  <text x="76" y="179" class="caps green">01 / TECHNICAL HEALTH</text>
+  <rect x="885" y="163" width="239" height="27" rx="13" fill="#e4f4ea"/>
+  <circle cx="902" cy="176.5" r="4.5" fill="#14734b"/>
+  <text x="916" y="181" font-size="14" font-weight="600" class="green">Monitored systems healthy</text>
+  <path d="M423 198 V286 M784 198 V286" stroke="#dce4e9"/>
+  <text x="76" y="242" class="metric green">100%</text>
+  <text x="76" y="270" font-size="18" class="muted">Service availability</text>
+  <text x="447" y="242" class="metric green">82 ms</text>
+  <text x="447" y="270" font-size="18" class="muted">API latency (p95)</text>
+  <text x="808" y="242" class="metric green">0</text>
+  <text x="808" y="270" font-size="18" class="muted">Critical technical alerts</text>
+  <!-- Correlation -->
+  <path d="M600 309 V338" stroke="#7c8b98" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <rect x="372" y="315" width="456" height="26" rx="13" fill="#f7f9fb"/>
+  <text x="600" y="333" text-anchor="middle" class="detail muted">Correlate business ID, domain events and traces</text>
+  <!-- Business journey -->
+  <rect x="52" y="350" width="1096" height="381" rx="13" fill="#ffffff" stroke="#cbd5df" stroke-width="1.5"/>
+  <text x="76" y="381" class="caps">02 / BUSINESS JOURNEY</text>
+  <rect x="927" y="363" width="197" height="28" rx="14" fill="#fdebed"/>
+  <circle cx="944" cy="377" r="4.5" fill="#a92330"/>
+  <text x="958" y="382" font-size="14" font-weight="700" class="red">OUTCOME OVERDUE</text>
+  <text x="126" y="412" font-size="14" font-weight="700" class="muted">BUSINESS MILESTONE</text>
+  <text x="485" y="412" font-size="14" font-weight="700" class="muted">TECHNICAL EVIDENCE</text>
+  <text x="1118" y="412" text-anchor="end" font-size="14" font-weight="700" class="muted">OBSERVATION / DEADLINE</text>
+  <path d="M100 442 V538" stroke="#27845b" stroke-width="2.5"/>
+  <path d="M100 538 V634" stroke="#9aa8b5" stroke-width="2" stroke-dasharray="5 6"/>
+  <rect x="72" y="561" width="1056" height="49" rx="7" fill="#fff0f1"/>
+  <circle cx="100" cy="442" r="12" fill="#14734b"/>
+  <path d="M94 442 l4 4 l7 -8" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="126" y="449" class="row">Application accepted</text>
+  <rect x="485" y="430" width="245" height="25" rx="5" fill="#eaf5ee"/>
+  <text x="497" y="447" class="detail green">Application trace · OK</text>
+  <text x="1118" y="449" text-anchor="end" font-size="21" font-weight="600" class="green">09:01:02</text>
+  <circle cx="100" cy="490" r="12" fill="#14734b"/>
+  <path d="M94 490 l4 4 l7 -8" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="126" y="497" class="row">Risk approved</text>
+  <rect x="485" y="478" width="245" height="25" rx="5" fill="#eaf5ee"/>
+  <text x="497" y="495" class="detail green">Underwriting trace · OK</text>
+  <text x="1118" y="497" text-anchor="end" font-size="21" font-weight="600" class="green">09:01:04</text>
+  <circle cx="100" cy="538" r="12" fill="#14734b"/>
+  <path d="M94 538 l4 4 l7 -8" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="126" y="545" class="row">Payment captured</text>
+  <rect x="485" y="526" width="245" height="25" rx="5" fill="#eaf5ee"/>
+  <text x="497" y="543" class="detail green">Payment trace · OK</text>
+  <text x="1118" y="545" text-anchor="end" font-size="21" font-weight="600" class="green">09:01:08</text>
+  <circle cx="100" cy="586" r="12" fill="#a92330"/>
+  <path d="M100 579 V587 M100 592 V593" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="126" y="593" class="row red">Policy issued</text>
+  <text x="485" y="593" class="detail red">No issuance evidence observed</text>
+  <text x="1118" y="593" text-anchor="end" font-size="18" font-weight="700" class="red">OVERDUE · 09:06:08</text>
+  <circle cx="100" cy="634" r="11" fill="#ffffff" stroke="#8493a2" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="126" y="641" class="row muted">Customer notified</text>
+  <text x="485" y="641" class="detail muted">Awaiting issuance</text>
+  <text x="1118" y="641" text-anchor="end" font-size="19" class="muted">Pending</text>
+  <path d="M76 661 H1124" stroke="#dce4e9"/>
+  <text x="76" y="687" font-size="17" font-weight="600" class="red">5-minute business deadline exceeded; actual issuance state unconfirmed.</text>
+  <text x="76" y="710" font-size="16" class="muted">Reconcile with Policy Management before initiating recovery.</text>
+  <!-- Takeaway -->
+  <text x="600" y="780" font-size="31" font-weight="700" text-anchor="middle">Absence has no stack trace.</text>
+  <text x="600" y="813" font-size="17" text-anchor="middle" class="muted">Detect what should have happened, not just what failed.</text>
+</svg>
