@@ -71,6 +71,10 @@ Keep ownership of business authorization policies with the responsible capabilit
 
 Constrain the authority of each identity by mandate, scope, and validity, limiting the business consequences of compromised identities and preventing unintended privilege amplification across trust boundaries.
 
+### Business observability beyond technical health
+
+Make expected business outcomes, milestones, and deadlines observable across domain boundaries, correlating business facts with technical evidence without transferring authority over business state.
+
 ## Architecture notes and diagrams
 
 The repository supports a growing collection of public GitHub Gists.
@@ -95,6 +99,7 @@ The repository supports a growing collection of public GitHub Gists.
 | When Does an Abstraction Become a Liability? | When does the cost of abstraction and coordination outweigh the cost of duplication? |
 | Where Should Authorization Decisions Live? | How should business policy ownership and authorization enforcement be distributed across trust boundaries? |
 | What Does Zero Trust Mean Inside an Application? | How can bounded authority limit the blast radius of a compromised identity across service boundaries? |
+| Can You Observe a Business Outcome Across Services? | How can expected business outcomes and overdue milestones be observed across services, even when technical health indicators remain normal? |
 
 Each diagram is intended to communicate one architectural distinction clearly.
 
@@ -121,8 +126,8 @@ architecture-assets/
 │   ├── who-owns-the-truth-when-data-is-replicated.svg
 │   ├── how-do-you-know-an-architecture-is-working.svg
 │   ├── when-does-an-abstraction-become-a-liability.svg
-│   ├── where-should-authorization-decisions-live.svg
-│   └── what-does-zero-trust-mean-inside-an-application.svg
+│   ├── what-does-zero-trust-mean-inside-an-application.svg
+│   └── can-you-observe-a-business-outcome-across-services.svg
 └── README.md
 ```
 
@@ -148,6 +153,7 @@ They use a consistent, minimalist visual language to prioritize architectural cl
 - AI Agents and Enterprise Systems
 - Business and Technology Alignment
 - Zero Trust, Bounded Authority, and Trust Blast Radius
+- Business Observability, Outcome Monitoring, and Exception Visibility
 
 ## Using these assets
 
