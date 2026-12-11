@@ -75,6 +75,10 @@ Constrain the authority of each identity by mandate, scope, and validity, limiti
 
 Make expected business outcomes, milestones, and deadlines observable across domain boundaries, correlating business facts with technical evidence without transferring authority over business state.
 
+### Business continuity through deliberate degradation
+
+Define how each dependency failure affects the business operation, choosing degradation, deferred execution, suspension, or fail-closed behavior according to the guarantees that must be preserved.
+
 ## Architecture notes and diagrams
 
 The repository supports a growing collection of public GitHub Gists.
@@ -100,6 +104,7 @@ The repository supports a growing collection of public GitHub Gists.
 | Where Should Authorization Decisions Live? | How should business policy ownership and authorization enforcement be distributed across trust boundaries? |
 | What Does Zero Trust Mean Inside an Application? | How can bounded authority limit the blast radius of a compromised identity across service boundaries? |
 | Can You Observe a Business Outcome Across Services? | How can expected business outcomes and overdue milestones be observed across services, even when technical health indicators remain normal? |
+| What Happens When a Dependency Becomes Unavailable? | When should an operation degrade, defer work, remain pending, or fail closed when a dependency becomes unavailable? |
 
 Each diagram is intended to communicate one architectural distinction clearly.
 
@@ -127,7 +132,8 @@ architecture-assets/
 │   ├── how-do-you-know-an-architecture-is-working.svg
 │   ├── when-does-an-abstraction-become-a-liability.svg
 │   ├── what-does-zero-trust-mean-inside-an-application.svg
-│   └── can-you-observe-a-business-outcome-across-services.svg
+│   ├── can-you-observe-a-business-outcome-across-services.svg
+│   └── what-happens-when-a-dependency-becomes-unavailable.svg
 └── README.md
 ```
 
@@ -154,6 +160,7 @@ They use a consistent, minimalist visual language to prioritize architectural cl
 - Business and Technology Alignment
 - Zero Trust, Bounded Authority, and Trust Blast Radius
 - Business Observability, Outcome Monitoring, and Exception Visibility
+- Dependency Resilience, Graceful Degradation, and Business Continuity
 
 ## Using these assets
 
