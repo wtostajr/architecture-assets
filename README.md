@@ -79,6 +79,10 @@ Make expected business outcomes, milestones, and deadlines observable across dom
 
 Define how each dependency failure affects the business operation, choosing degradation, deferred execution, suspension, or fail-closed behavior according to the guarantees that must be preserved.
 
+### Deployment autonomy justified by evidence
+
+Separate deployment boundaries when measurable gains in change autonomy, scalability, or failure isolation justify the recurring cost of distribution and the capability is ready for independent operation.
+
 ## Architecture notes and diagrams
 
 The repository supports a growing collection of public GitHub Gists.
@@ -105,6 +109,7 @@ The repository supports a growing collection of public GitHub Gists.
 | What Does Zero Trust Mean Inside an Application? | How can bounded authority limit the blast radius of a compromised identity across service boundaries? |
 | Can You Observe a Business Outcome Across Services? | How can expected business outcomes and overdue milestones be observed across services, even when technical health indicators remain normal? |
 | What Happens When a Dependency Becomes Unavailable? | When should an operation degrade, defer work, remain pending, or fail closed when a dependency becomes unavailable? |
+| When Should You Split a System? | When do measurable gains in autonomy justify independent deployment and the recurring cost of distribution? |
 
 Each diagram is intended to communicate one architectural distinction clearly.
 
@@ -133,7 +138,8 @@ architecture-assets/
 │   ├── when-does-an-abstraction-become-a-liability.svg
 │   ├── what-does-zero-trust-mean-inside-an-application.svg
 │   ├── can-you-observe-a-business-outcome-across-services.svg
-│   └── what-happens-when-a-dependency-becomes-unavailable.svg
+│   ├── what-happens-when-a-dependency-becomes-unavailable.svg
+│   └── when-should-you-split-a-system.svg
 └── README.md
 ```
 
@@ -161,6 +167,7 @@ They use a consistent, minimalist visual language to prioritize architectural cl
 - Zero Trust, Bounded Authority, and Trust Blast Radius
 - Business Observability, Outcome Monitoring, and Exception Visibility
 - Dependency Resilience, Graceful Degradation, and Business Continuity
+- Modular Monoliths, Deployment Autonomy, and Architectural Evolution
 
 ## Using these assets
 

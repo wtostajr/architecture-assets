@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+<title id="title">When Should You Split a System?</title>
+<desc id="desc">Decision matrix comparing the expected benefit of independent deployment against boundary readiness. High benefit with high readiness favors incremental extraction; high benefit with low readiness favors decoupling first; low benefit favors remaining modular. Evidence of release friction, workload isolation and operational autonomy must be balanced against the ongoing cost of distribution. Measure actual outcomes after extraction.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1 1 L6 4 L1 7" fill="none" stroke="#64748b" stroke-width="1.4"/></marker>
+</defs>
+<rect width="1440" height="1080" fill="#f8fafc"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif" fill="#0f172a">
+  <text x="72" y="65" font-size="15" font-weight="700" letter-spacing="2" fill="#64748b">ARCHITECTURE ASSETS · ARCHITECTURE EVOLUTION</text>
+  <text x="72" y="124" font-size="43" font-weight="700">When Should You Split a System?</text>
+  <text x="72" y="165" font-size="22" fill="#475569">An independent deployment must create more autonomy than complexity.</text>
+
+  <!-- Decision matrix -->
+  <text x="72" y="227" font-size="17" font-weight="700" letter-spacing="1.4" fill="#334155">DEPLOYMENT DECISION MATRIX</text>
+  <text x="918" y="227" font-size="17" font-weight="700" letter-spacing="1.4" fill="#334155">EVIDENCE BEHIND THE DECISION</text>
+
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none">
+    <path d="M110 677 V272" marker-end="url(#arrow)"/>
+    <path d="M130 704 H865" marker-end="url(#arrow)"/>
+  </g>
+  <text x="75" y="474" transform="rotate(-90 75 474)" font-size="17" font-weight="700" text-anchor="middle" fill="#334155">BOUNDARY READINESS</text>
+  <text x="121" y="266" font-size="14" font-weight="700" fill="#64748b">HIGH</text>
+  <text x="121" y="695" font-size="14" font-weight="700" fill="#64748b">LOW</text>
+
+  <g stroke-width="1.25">
+    <rect x="130" y="281" width="362" height="194" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="502" y="281" width="362" height="194" rx="12" fill="#e6f5ef" stroke="#86bda8"/>
+    <rect x="130" y="485" width="362" height="194" rx="12" fill="#eef2f6" stroke="#cbd5e1"/>
+    <rect x="502" y="485" width="362" height="194" rx="12" fill="#fff7e7" stroke="#e6bf7e"/>
+  </g>
+
+  <!-- High readiness, low benefit -->
+  <path d="M142 282 H480" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <text x="152" y="316" font-size="14" font-weight="700" fill="#64748b" letter-spacing=".6">READY, BUT NOT JUSTIFIED</text>
+  <text x="152" y="355" font-size="25" font-weight="700">Stay modular</text>
+  <text x="152" y="389" font-size="18" fill="#475569">Keep explicit ownership and</text>
+  <text x="152" y="414" font-size="18" fill="#475569">in-process integration.</text>
+  <text x="152" y="448" font-size="17" font-weight="600" fill="#334155">Preserve the option to extract.</text>
+
+  <!-- High readiness, high benefit -->
+  <path d="M514 282 H852" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <text x="524" y="316" font-size="14" font-weight="700" fill="#0f766e" letter-spacing=".6">READY AND JUSTIFIED</text>
+  <text x="524" y="355" font-size="25" font-weight="700">Extract incrementally</text>
+  <text x="524" y="389" font-size="18" fill="#334155">Separate deployment around</text>
+  <text x="524" y="414" font-size="18" fill="#334155">a stable ownership boundary.</text>
+  <text x="524" y="448" font-size="17" font-weight="600" fill="#0f766e">Validate the autonomy gained.</text>
+
+  <!-- Low readiness, low benefit -->
+  <path d="M142 486 H480" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+  <text x="152" y="520" font-size="14" font-weight="700" fill="#64748b" letter-spacing=".6">NO COMPELLING PRESSURE</text>
+  <text x="152" y="559" font-size="25" font-weight="700">Strengthen the design</text>
+  <text x="152" y="593" font-size="18" fill="#475569">Improve seams and eliminate</text>
+  <text x="152" y="618" font-size="18" fill="#475569">unnecessary coupling.</text>
+  <text x="152" y="652" font-size="17" font-weight="600" fill="#334155">Avoid premature distribution.</text>
+
+  <!-- Low readiness, high benefit -->
+  <path d="M514 486 H852" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+  <text x="524" y="520" font-size="14" font-weight="700" fill="#92400e" letter-spacing=".6">PRESSURE, BUT NOT READY</text>
+  <text x="524" y="559" font-size="25" font-weight="700">Decouple first</text>
+  <text x="524" y="593" font-size="18" fill="#475569">Resolve shared invariants,</text>
+  <text x="524" y="618" font-size="18" fill="#475569">data and release dependencies.</text>
+  <text x="524" y="652" font-size="17" font-weight="600" fill="#92400e">Reassess before extracting.</text>
+
+  <text x="130" y="731" font-size="14" font-weight="700" fill="#64748b">LOW</text>
+  <text x="864" y="731" font-size="14" font-weight="700" fill="#64748b" text-anchor="end">HIGH</text>
+  <text x="497" y="731" font-size="17" font-weight="700" text-anchor="middle" fill="#334155">EXPECTED NET BENEFIT OF A SPLIT</text>
+
+  <!-- Evidence panel -->
+  <rect x="918" y="251" width="450" height="207" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="942" y="281" font-size="14" font-weight="700" letter-spacing=".8" fill="#0f766e">NET BENEFIT · VALUE MINUS COST</text>
+  <text x="942" y="314" font-size="23" font-weight="700">What changes when we split?</text>
+  <circle cx="949" cy="338" r="3.5" fill="#0f766e"/><text x="964" y="344" font-size="17" fill="#334155">Less release contention and wait time</text>
+  <circle cx="949" cy="368" r="3.5" fill="#0f766e"/><text x="964" y="374" font-size="17" fill="#334155">Independent scaling or failure isolation</text>
+  <path d="M942 394 H1344" stroke="#e2e8f0"/>
+  <text x="942" y="418" font-size="17" fill="#475569">Offset by network failure, consistency,</text>
+  <text x="942" y="441" font-size="17" fill="#475569">contracts and operational overhead.</text>
+
+  <rect x="918" y="471" width="450" height="208" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="942" y="502" font-size="14" font-weight="700" letter-spacing=".8" fill="#475569">READINESS · ABILITY TO OPERATE ALONE</text>
+  <text x="942" y="535" font-size="23" font-weight="700">What must stay independent?</text>
+  <g font-size="17" fill="#334155">
+    <circle cx="949" cy="558" r="3.5" fill="#64748b"/><text x="964" y="564">Data, decisions and business invariants</text>
+    <circle cx="949" cy="588" r="3.5" fill="#64748b"/><text x="964" y="594">Version-tolerant integration contracts</text>
+    <circle cx="949" cy="618" r="3.5" fill="#64748b"/><text x="964" y="624">Release and recovery capability</text>
+    <circle cx="949" cy="648" r="3.5" fill="#64748b"/><text x="964" y="654">End-to-end operational accountability</text>
+  </g>
+
+  <!-- Outcome verification -->
+  <rect x="72" y="776" width="1296" height="170" rx="16" fill="white" stroke="#cbd5e1"/>
+  <text x="99" y="809" font-size="14" font-weight="700" letter-spacing="1.2" fill="#64748b">VALIDATE THE ARCHITECTURAL HYPOTHESIS</text>
+
+  <g>
+    <circle cx="120" cy="865" r="20" fill="#e2e8f0"/>
+    <text x="120" y="871" text-anchor="middle" font-size="17" font-weight="700">1</text>
+    <text x="153" y="859" font-size="21" font-weight="700">Establish the baseline</text>
+    <text x="153" y="887" font-size="17" fill="#475569">Lead time, coupled releases,</text>
+    <text x="153" y="910" font-size="17" fill="#475569">scaling and incident impact.</text>
+    <path d="M455 865 H497" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+    <circle cx="531" cy="865" r="20" fill="#e2e8f0"/>
+    <text x="531" y="871" text-anchor="middle" font-size="17" font-weight="700">2</text>
+    <text x="564" y="859" font-size="21" font-weight="700">Extract one capability</text>
+    <text x="564" y="887" font-size="17" fill="#475569">Introduce independent operation</text>
+    <text x="564" y="910" font-size="17" fill="#475569">with controlled migration risk.</text>
+    <path d="M865 865 H908" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+    <circle cx="942" cy="865" r="20" fill="#d1fae5"/>
+    <text x="942" y="871" text-anchor="middle" font-size="17" font-weight="700" fill="#0f766e">3</text>
+    <text x="975" y="859" font-size="21" font-weight="700">Measure the net outcome</text>
+    <text x="975" y="887" font-size="17" fill="#475569">Compare autonomy gained with</text>
+    <text x="975" y="910" font-size="17" fill="#475569">new coordination and run costs.</text>
+  </g>
+
+  <rect x="72" y="975" width="1296" height="66" rx="14" fill="#0f172a"/>
+  <text x="720" y="1017" font-size="25" text-anchor="middle" font-weight="700" fill="#ffffff">Split for autonomy, not for topology.</text>
+</g>
+</svg>
